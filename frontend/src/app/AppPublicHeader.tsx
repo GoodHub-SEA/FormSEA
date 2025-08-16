@@ -1,3 +1,4 @@
+import { Box, Flex } from '@chakra-ui/react'
 import { useTranslation } from 'react-i18next'
 import { Link } from 'react-router-dom'
 
@@ -5,6 +6,7 @@ import { BxsHelpCircle } from '~assets/icons/BxsHelpCircle'
 import { FORM_GUIDE } from '~constants/links'
 import { LOGIN_ROUTE } from '~constants/routes'
 import Button from '~components/Button'
+import { LanguageSelector } from '~components/LanguageSelector'
 import { PublicHeader } from '~templates/PublicHeader'
 
 export const AppPublicHeader = ({ bg }: { bg?: string }): JSX.Element => {
@@ -23,15 +25,18 @@ export const AppPublicHeader = ({ bg }: { bg?: string }): JSX.Element => {
     <PublicHeader
       publicHeaderLinks={publicHeaderLinks}
       ctaElement={
-        <Button
-          variant={bg ? 'inverseOutline' : 'solid'}
-          basecolorintensity={500}
-          colorScheme="primary"
-          as={Link}
-          to={LOGIN_ROUTE}
-        >
-          {t('features.app.ctaButton.login')}
-        </Button>
+        <Flex align="center" gap={4}>
+          <LanguageSelector />
+          <Button
+            variant={bg ? 'inverseOutline' : 'solid'}
+            basecolorintensity={500}
+            colorScheme="primary"
+            as={Link}
+            to={LOGIN_ROUTE}
+          >
+            {t('features.app.ctaButton.login')}
+          </Button>
+        </Flex>
       }
       bg={bg}
     />

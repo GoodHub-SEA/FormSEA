@@ -5,6 +5,7 @@ import { Language } from '~shared/types'
 import { enSG } from './en-sg'
 import { msSG } from './ms-sg'
 import { taSG } from './ta-sg'
+import { thTH } from './th-th'
 import { zhSG } from './zh-sg'
 
 export const locales = {
@@ -12,4 +13,5 @@ export const locales = {
   [Language.CHINESE]: zhSG as unknown as ResourceLanguage,
   [Language.MALAY]: msSG as unknown as ResourceLanguage,
   [Language.TAMIL]: taSG as unknown as ResourceLanguage,
+  ['th-TH']: thTH as unknown as ResourceLanguage,
 }

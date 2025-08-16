@@ -79,6 +79,7 @@ export enum Language {
   CHINESE = 'zh-SG',
   MALAY = 'ms-SG',
   TAMIL = 'ta-SG',
+  THAI = 'th-TH',
 }
 
 export enum FormStatus {
