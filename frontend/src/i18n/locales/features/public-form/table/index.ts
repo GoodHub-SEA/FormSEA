@@ -11,3 +11,4 @@ export interface Table {
 export * from './ms-sg'
 export * from './ta-sg'
 export * from './zh-sg'
+export * from './th-th'
